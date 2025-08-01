@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Minigames.Medidores_estables"
+             Title="Medidores estables">
+
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Instrucciones" Clicked="show_Help"/>
+    </ContentPage.ToolbarItems>
+
+    <Grid RowDefinitions="*,*,*,*">
+            <Grid RowDefinitions="*,*">
+                <Label Text="Tanque 1" FontSize="Title" Grid.Row="0"/>
+                <Grid ColumnDefinitions="*,*" Grid.Row="1">
+                <Rectangle x:Name="Tank1ProgressBar"  HeightRequest="50" Grid.Column="1" Fill="OrangeRed"/>
+                    <Button Text="Llenando" Clicked="OnButtonClicked" CommandParameter="1" Grid.Column="0" BackgroundColor="OrangeRed" />
+                </Grid>
+            
+            </Grid>
+            <Grid RowDefinitions="*,*" Grid.Row="1">
+                <Label Text="Tanque 2" FontSize="Title" Grid.Row="0"/>
+                <Grid ColumnDefinitions="*,*" Grid.Row="1">
+                <Rectangle x:Name="Tank2ProgressBar"  HeightRequest="50" Grid.Column="1" Fill="Red"/>
+                <Button Text="Llenando" Clicked="OnButtonClicked" CommandParameter="2" Grid.Column="0" BackgroundColor="OrangeRed"  />
+                </Grid>
+
+            </Grid>
+            <Grid RowDefinitions="*,*" Grid.Row="2">
+                <Label Text="Tanque 3" FontSize="Title" Grid.Row="0"/>
+                <Grid ColumnDefinitions="*,*" Grid.Row="1">
+                <Rectangle x:Name="Tank3ProgressBar"  HeightRequest="50" Grid.Column="1" Fill="Red"/>
+                <Button Text="Llenando" Clicked="OnButtonClicked" CommandParameter="3" Grid.Column="0" BackgroundColor="OrangeRed"  />
+                </Grid>
+
+            </Grid>
+            <Grid RowDefinitions="*,*" Grid.Row="3">
+                <Label Text="Tanque 4" FontSize="Title" Grid.Row="0"/>
+                <Grid ColumnDefinitions="*,*" Grid.Row="1">
+                    <Rectangle x:Name="Tank4ProgressBar"  HeightRequest="50" Grid.Column="1" Fill="Red"/>
+                <Button Text="Llenando" Clicked="OnButtonClicked" CommandParameter="4" Grid.Column="0"  BackgroundColor="OrangeRed" />
+                </Grid>
+
+            </Grid>
+    </Grid>
+
+
+</ContentPage>

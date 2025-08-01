@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Endo_M1MiC.ControlRoom"
+             xmlns:local="clr-namespace:Endo_M1MiC"
+             Title="Cuarto de control"
+             BackgroundColor="Black"
+             >
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="Ayuda" Clicked="show_Help"/>
+    </ContentPage.ToolbarItems>
+
+    <Grid>
+        <Image Source="parts_service.png"/>
+        <Grid x:Name="Vista" RowDefinitions="0.4*,*,0.3*">
+
+            <Image Source="{Binding Path=Current_Endo.Skin}" Grid.Row="1"/>
+
+        </Grid>
+
+        <Grid x:Name="GUI" Margin="20" ColumnDefinitions="{OnPlatform '*,*,*',Android='0.5*,*,0.5*'}" RowDefinitions="{OnPlatform '*,*,*,100',Android='*,2*,50'} ">
+            
+            <Grid ColumnDefinitions="50,*" >
+                <Image Source="fazcoin.png" VerticalOptions="Start"/>
+                <Label 
+                Text="{Binding Path=Fazcoins}"
+                FontFamily="fnaf_font"
+                FontSize="{OnPlatform 32,Android=24}"
+                x:Name="FazCoin" Grid.Column="1"
+                    TextColor="White"
+                    VerticalOptions="Start"
+                    Margin="15,15"/>
+            </Grid>
+            
+            <Label
+                Text="{Binding Path=RemainTime}"
+                FontFamily="fnaf_font"
+                FontSize="24"
+                Grid.Column="2"
+                TextColor="White"
+                HorizontalOptions="End"/>
+            
+            <ScrollView Orientation="Horizontal" Grid.Row="{OnPlatform 2,Android=1}" Grid.Column="1"   VerticalOptions="EndAndExpand"  HorizontalOptions="Center">
+                <HorizontalStackLayout x:Name="Tienda" HeightRequest="{Binding Source={RelativeSource AncestorType={x:Type ScrollView}}, Path=Height}" VerticalOptions="Center"/>
+            </ScrollView>
+            
+        </Grid>
+        <local:softwareroom IsVisible="False" x:Name="monitor"/>
+        <Button Text="Programar" BackgroundColor="#5B5E5D77" TextColor="White" FontSize="18" Clicked="Aparecer" HeightRequest="50" VerticalOptions="End" Margin="100,0" FontAttributes="Bold"/>
+    </Grid>
+</ContentPage>

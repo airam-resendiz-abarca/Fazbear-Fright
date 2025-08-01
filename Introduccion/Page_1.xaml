@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Introduccion.Page_1" BackgroundColor="Black">
+    <Grid RowDefinitions="2*,*">
+        <Image Source="fnaf_logo.jpg" Grid.Row="0"/>
+        <ScrollView Grid.Row="1" IsVisible="{OnPlatform False,Android=True}">
+            <Label 
+            Text="Bienvenido a la familia de Fazbear Entertainment
+ Esta es una pequeña introducción a tu trabajo, los detalles más profundos los puedes encontrar en el libro de seguridad que se te ofreció 
+ dentro de la capacitación intensiva (La capacitación no conlleva remuneración de ningún tipo)"
+            VerticalOptions="Start" 
+            HorizontalOptions="Center"
+            LineBreakMode="WordWrap"
+            FontSize="20"
+            TextColor="White"
+            Grid.Row="1" Margin="100,5"/>
+        </ScrollView>
+        <Label 
+            Text="Bienvenido a la familia de Fazbear Entertainment
+ Esta es una pequeña introducción a tu trabajo, los detalles más profundos los puedes encontrar en el libro de seguridad que se te ofreció 
+ dentro de la capacitación intensiva (La capacitación no conlleva remuneración de ningún tipo)"
+            VerticalOptions="Start" 
+            HorizontalOptions="Center"
+            LineBreakMode="WordWrap"
+            FontSize="20"
+            Grid.Row="1" Margin="100,5"
+            TextColor="White"
+            IsVisible="{OnPlatform True,Android=False}"/>
+    </Grid>
+</ContentView>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="FazBear_Fright.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:FazBear_Fright"
+    xmlns:game="clr-namespace:Introduccion;assembly=Introduccion"
+    xmlns:Endo="clr-namespace:Endo_M1MiC;assembly=Endo_M1MiC"
+    xmlns:minigames="clr-namespace:Minigames;assembly=Minigames"
+    Shell.FlyoutBehavior="Disabled"
+    FlyoutBackgroundColor="OrangeRed"
+    FlyoutVerticalScrollMode="Enabled"
+    Shell.TitleColor="White"
+    Shell.ForegroundColor="White"
+    Shell.BackgroundColor="OrangeRed"
+    >
+    <Shell.FlyoutHeader>
+        <Image Source="fazbear_entertaiment.png" HeightRequest="{OnPlatform Android=200, Default=500}"/>
+    </Shell.FlyoutHeader>
+    <FlyoutItem FlyoutItemIsVisible="False">
+        <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate game:Historia}"
+        Route="MainPage" />
+    </FlyoutItem>
+
+    <FlyoutItem FlyoutItemIsVisible="True" Title="Main Stage">
+        <ShellContent
+            x:Name="MainStage"
+        Title="Main Stage"
+        ContentTemplate="{DataTemplate Endo:MainStage}"
+        Route="MainStage" />
+    </FlyoutItem>
+
+    <FlyoutItem FlyoutItemIsVisible="True" Title="Control Room">
+        <ShellContent
+        Title="Cuarto de Control"
+        ContentTemplate="{DataTemplate Endo:ControlRoom}"
+        Route="ControlRoom" />
+    </FlyoutItem>
+
+    <FlyoutItem FlyoutItemIsVisible="True" Title="Minijuegos">
+        <ShellContent
+            Title="Minijuegos"
+            ContentTemplate="{DataTemplate minigames:MainMenu}"
+            Route="Minigames"/>
+    </FlyoutItem>
+
+    
+
+
+
+
+</Shell>

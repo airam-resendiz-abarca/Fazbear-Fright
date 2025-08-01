@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Endo_M1MiC.Item"
+             Margin="20" HeightRequest="100">
+    <Grid>
+        
+        <Grid RowDefinitions="4*,*,*">
+            <Image Grid.Row="0" Source="{Binding Path=Elemento}"/>
+            <Label Grid.Row="1" Text="{Binding Titulo}" FontSize="{OnPlatform 20,Android=12}" TextColor="White"/>
+            <Grid Grid.Row="2" ColumnDefinitions="*,2*">
+                <Image Grid.Column="0" Source="fazcoin.png"/>
+
+                <Label Grid.Column="1" Text="{Binding Fazcoins}" VerticalOptions="Center" FontSize="16" FontAttributes="Bold" TextColor="White" />
+            </Grid>
+        </Grid>
+        <Button x:Name="panel" BackgroundColor="Transparent" Clicked="Button_Clicked"  FontSize="18" FontAttributes="Bold" TextColor="White"/>
+    </Grid>
+    
+</ContentView>

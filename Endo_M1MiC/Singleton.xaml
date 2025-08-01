@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Endo_M1MiC.Singleton"
+             xmlns:local="clr-namespace:Endo_M1MiC"
+             Title="Singleton">
+    <ContentPage.BindingContext>
+        <local:FazBear_situation/>
+    </ContentPage.BindingContext>
+    <Grid>
+        <Grid x:Name="GUI">
+            <Label 
+                Text="{Binding Fazcoins}"/>
+        </Grid>
+        <Grid x:Name="Vista"></Grid>
+    </Grid>
+</ContentPage>

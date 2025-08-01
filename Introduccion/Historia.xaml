@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Introduccion.Historia"
+             Title="Historia" Shell.NavBarIsVisible="False">
+    <Grid >
+        <Grid x:Name="Histo"/>
+        <Grid ColumnDefinitions="100,*,100" RowDefinitions="*,50">
+            <Button Text="Menu"  BackgroundColor="White" TextColor="Black" Clicked="hist" VerticalOptions="End" HorizontalOptions="Start" Grid.Column="0" Grid.Row="1"/>
+            <Button Text="Siguiente"  BackgroundColor="White" TextColor="Black" Clicked="hist" VerticalOptions="End" HorizontalOptions="Start" Grid.Column="2" Grid.Row="1"/>
+
+
+        </Grid>
+    </Grid>
+    
+</ContentPage>

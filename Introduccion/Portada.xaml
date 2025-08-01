@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Introduccion.Portada"
+             BackgroundColor="Black">
+    <Grid RowDefinitions="*,*,*">
+        <Label Text="3° Parcial" VerticalOptions="Center" HorizontalOptions="Center" Grid.Row="0" FontSize="20" FontFamily="fnaf_font" TextColor="White"/>
+        <Label Text="Humanidades IV Desarrollo Personal y Profesional" VerticalOptions="Center" HorizontalOptions="Center" Grid.Row="1" TextColor="White" FontSize="20" FontFamily="fnaf_font"/>
+        <Grid ColumnDefinitions="*,0.5*" Grid.Row="2">
+            <Label Text="Alumno: Resendiz Abarca Airam" VerticalOptions="Center" HorizontalOptions="Center" Grid.Column="0" FontSize="20" TextColor="White" FontFamily="fnaf_font"/>
+            <Label Text="Grupo: 8CM11" VerticalOptions="Center" HorizontalOptions="Center" Grid.Column="1" FontSize="20" TextColor="White" FontFamily="fnaf_font"/>
+        </Grid>
+        
+    </Grid>
+</ContentView>
